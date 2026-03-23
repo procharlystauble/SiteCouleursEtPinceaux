@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Couleurs et pinceaux, votre artisan peintre de confiance à Toulouse (31200). Peinture intérieure, sols, plafonds et décoration. Devis gratuit et intervention rapide.">
+    <title>Couleurs et pinceaux | Artisan Peintre & Décorateur à Toulouse</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0fdfa',
+                            100: '#ccfbf1',
+                            500: '#14b8a6', // Teal elegant
+                            600: '#0d9488',
+                            700: '#0f766e',
+                            900: '#134e4a',
+                        },
+                        accent: {
+                            500: '#f59e0b', // Amber for contrast/CTAs
+                            600: '#d97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-gray-800 bg-gray-50 antialiased selection:bg-brand-500 selection:text-white">
+
+    <!-- Header Sticky -->
+    <header class="fixed top-0 left-0 w-full bg-white/95 backdrop-blur-sm shadow-md z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-brand-100 flex items-center justify-center text-brand-600">
+                        <i class="fa-solid fa-paint-roller text-xl"></i>
+                    </div>
+                    <a href="#" class="font-heading font-bold text-2xl text-gray-900 tracking-tight">
+                        Couleurs et pinceaux
+                    </a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#services" class="text-gray-600 hover:text-brand-600 font-medium transition-colors">Nos Services</a>
+                    <a href="#pourquoi-nous" class="text-gray-600 hover:text-brand-600 font-medium transition-colors">Pourquoi Nous</a>
+                    <a href="#avis" class="text-gray-600 hover:text-brand-600 font-medium transition-colors">Avis Clients</a>
+                </div>
+                <div>
+                    <a href="tel:0676752520" class="inline-flex items-center justify-center px-6 py-2.5 border border-transparent text-sm font-bold rounded-full text-white bg-gradient-to-r from-brand-500 to-brand-700 hover:from-brand-600 hover:to-brand-800 shadow-lg hover:shadow-brand-500/30 transform hover:-translate-y-0.5 transition-all">
+                        <i class="fa-solid fa-phone mr-2"></i>
+                        06 76 75 25 20
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden flex items-center min-h-[90vh]">
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://loremflickr.com/1920/1080/painter,interior" alt="Artisan peintre Toulouse" class="w-full h-full object-cover object-center" />
+            <div class="absolute inset-0 bg-gray-900/75 mix-blend-multiply"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-gray-900/60 to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="inline-flex items-center px-4 py-2 rounded-full bg-brand-500/20 border border-brand-400/30 backdrop-blur-sm mb-8">
+                <span class="flex h-2 w-2 rounded-full bg-brand-400 mr-2 animate-pulse"></span>
+                <span class="text-brand-100 text-sm font-semibold tracking-wide uppercase">Artisan Peintre N°1 à Toulouse (31200)</span>
+            </div>
+            
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-heading font-extrabold text-white mb-6 leading-tight drop-shadow-lg">
+                Redonnez vie à votre intérieur avec <br class="hidden lg:block"/>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-300 to-brand-100">un artisan d'excellence</span>
+            </h1>
+            
+            <div class="max-w-3xl mx-auto">
+                <p class="text-lg sm:text-xl text-gray-200 mb-10 font-light leading-relaxed">
+                    <strong class="font-semibold text-white">Marre des murs ternes, des finitions bâclées ou des chantiers interminables ?</strong><br>
+                    Ne laissez pas la rénovation de votre maison devenir une source de stress. Couleurs et pinceaux vous garantit un travail perfectionniste, des conseils sur-mesure et un espace laissé <strong class="text-white">impeccable</strong>. Note : 5/5 par nos clients.
+                </p>
+            </div>
+            
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4 sm:gap-6">
+                <a href="tel:0676752520" class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 text-lg font-bold rounded-full text-white bg-gradient-to-r from-accent-500 to-accent-600 hover:from-accent-600 hover:to-accent-700 shadow-xl shadow-accent-500/30 transform hover:scale-105 transition-all ring-4 ring-accent-500/20">
+                    <i class="fa-solid fa-clipboard-list mr-3 text-xl"></i>
+                    Demander mon devis gratuit
+                </a>
+                <span class="text-gray-300 text-sm flex items-center font-medium">
+                    <i class="fa-solid fa-check-circle text-brand-400 mr-2"></i> Intervention rapide à Toulouse et environs
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAS Section (Problem, Agitation, Solution) / Intro SEO -->
+    <section class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
+            <h2 class="text-3xl font-heading font-bold text-gray-900 mb-6">Votre projet de rénovation mérite mieux que de l'à-peu-près</h2>
+            <p class="text-gray-600 text-lg leading-relaxed mb-6">
+                Peindre un plafond, rénover un escalier ou repenser la décoration d'une pièce exige de la technique, du temps et les bons produits. Une peinture mal appliquée ou un sol mal préparé finit par s'écailler, ternissant l'atmosphère de votre maison. 
+            </p>
+            <p class="text-gray-600 text-lg leading-relaxed font-medium">
+                C'est là que j'interviens. Chez <span class="text-brand-600 font-bold">Couleurs et pinceaux</span>, installé au 13 Imp. Duroc à Toulouse, je mets mon exigence et mon savoir-faire d'artisan passionné à votre service pour un résultat qui perdurera dans le temps, tout en respectant votre budget et vos délais.
+            </p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50 border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-brand-600 font-bold tracking-wider uppercase text-sm">Mon Expertise</span>
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-gray-900 mt-2 mb-4">Des prestations sur-mesure pour sublimer votre habitat</h2>
+                <div class="w-24 h-1 bg-brand-500 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-10">
+                <!-- Service 1 -->
+                <div class="bg-white rounded-2xl shadow-lg shadow-gray-200/50 hover:shadow-xl hover:-translate-y-2 transition-all duration-300 overflow-hidden group">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="https://loremflickr.com/800/600/painter?random=1" alt="Peinture intérieure murs et plafonds" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-gray-900/80 to-transparent"></div>
+                        <i class="fa-solid fa-fill-drip absolute bottom-4 left-4 text-3xl text-brand-400"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-heading font-bold text-xl text-gray-900 mb-3">Peinture Intérieure (Murs & Plafonds)</h3>
+                        <p class="text-gray-600 mb-6 leading-relaxed">Redonnez de l'éclat à vos pièces de vie. Je prépare minutieusement vos supports et applique des peintures de qualité professionnelle pour des finitions lisses et parfaites, adaptées même aux maisons anciennes.</p>
+                        <a href="tel:0676752520" class="text-brand-600 font-semibold hover:text-brand-800 inline-flex items-center transition-colors">
+                            Parlons de votre projet <i class="fa-solid fa-arrow-right ml-2 text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white rounded-2xl shadow-lg shadow-gray-200/50 hover:shadow-xl hover:-translate-y-2 transition-all duration-300 overflow-hidden group">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="https://loremflickr.com/800/600/painter,floor?random=2" alt="Peinture sols et escaliers" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-gray-900/80 to-transparent"></div>
+                        <i class="fa-solid fa-stairs absolute bottom-4 left-4 text-3xl text-brand-400"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-heading font-bold text-xl text-gray-900 mb-3">Peinture Sols & Escaliers</h3>
+                        <p class="text-gray-600 mb-6 leading-relaxed">Une expertise spécifique pour des zones à fort passage. Que ce soit pour un escalier en bois à moderniser ou un sol à rénover, j'utilise des résines et peintures ultra-résistantes garantissant esthétisme et longévité.</p>
+                        <a href="tel:0676752520" class="text-brand-600 font-semibold hover:text-brand-800 inline-flex items-center transition-colors">
+                            Parlons de votre projet <i class="fa-solid fa-arrow-right ml-2 text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white rounded-2xl shadow-lg shadow-gray-200/50 hover:shadow-xl hover:-translate-y-2 transition-all duration-300 overflow-hidden group">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="https://loremflickr.com/800/600/painter,decoration?random=3" alt="Agencement et décoration Toulouse" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-gray-900/80 to-transparent"></div>
+                        <i class="fa-solid fa-house-chimney-window absolute bottom-4 left-4 text-3xl text-brand-400"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-heading font-bold text-xl text-gray-900 mb-3">Agencement & Décoration</h3>
+                        <p class="text-gray-600 mb-6 leading-relaxed">Plus qu'un simple coup de pinceau, je vous accompagne dans le choix des couleurs et des finitions pour sublimer votre agencement intérieur. Des conseils avisés pour créer une atmosphère qui vous ressemble.</p>
+                        <a href="tel:0676752520" class="text-brand-600 font-semibold hover:text-brand-800 inline-flex items-center transition-colors">
+                            Parlons de votre projet <i class="fa-solid fa-arrow-right ml-2 text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="pourquoi-nous" class="py-20 bg-brand-900 text-white relative overflow-hidden">
+        <!-- Decorative bg -->
+        <div class="absolute top-0 left-0 w-full h-full overflow-hidden z-0 opacity-10 pointer-events-none">
+            <svg class="absolute -top-24 -right-24 w-96 h-96" fill="currentColor" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50"></circle></svg>
+            <svg class="absolute -bottom-24 -left-24 w-96 h-96" fill="currentColor" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50"></circle></svg>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-heading font-bold mb-6">Pourquoi 100% de mes clients me recommandent ?</h2>
+                    <p class="text-brand-100 text-lg mb-8 leading-relaxed">
+                        Avec une note de <strong class="text-white text-xl">5/5 basée sur 41 avis</strong> Google, Couleurs et pinceaux s'impose comme l'artisan de confiance à Toulouse. Mon engagement : respecter les règles de l'art pour vous offrir une tranquillité d'esprit totale.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-brand-800 flex items-center justify-center border border-brand-700">
+                                <i class="fa-solid fa-broom text-brand-300 text-xl"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-xl font-bold mb-1">Un chantier laissé propre</h4>
+                                <p class="text-brand-100/80">Fini le nettoyage interminable après le passage des artisans. Je rends les lieux impeccables pour que vous n'ayez plus qu'à replacer vos meubles.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-brand-800 flex items-center justify-center border border-brand-700">
+                                <i class="fa-solid fa-clock text-brand-300 text-xl"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-xl font-bold mb-1">Sérieux et ponctuel</h4>
+                                <p class="text-brand-100/80">Le respect des délais et de votre emploi du temps est ma priorité. Je m'engage sur une date, je la respecte.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-brand-800 flex items-center justify-center border border-brand-700">
+                                <i class="fa-solid fa-comments text-brand-300 text-xl"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-xl font-bold mb-1">Des conseils d'expert</h4>
+                                <p class="text-brand-100/80">Je suis à votre écoute pour comprendre vos besoins, m'adapter à votre budget et vous guider vers les meilleurs produits.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-10">
+                        <a href="tel:0676752520" class="inline-flex items-center px-8 py-4 text-lg font-bold rounded-full text-brand-900 bg-white hover:bg-gray-100 shadow-xl transform hover:-translate-y-1 transition-all">
+                            Appeler l'artisan maintenant
+                            <i class="fa-solid fa-phone-volume ml-3"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <img src="https://loremflickr.com/800/1000/painter?random=4" alt="Artisan peintre au travail" class="rounded-2xl shadow-2xl w-full object-cover h-[600px]">
+                    <div class="absolute -bottom-8 -left-8 bg-white p-6 rounded-2xl shadow-xl border border-gray-100 hidden md:block">
+                        <div class="flex items-center gap-4">
+                            <div class="text-4xl text-yellow-400"><i class="fa-solid fa-star"></i></div>
+                            <div>
+                                <div class="text-2xl font-black text-gray-900">5.0/5</div>
+                                <div class="text-gray-600 font-medium text-sm">Sur Google Maps (41 avis)</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="avis" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-gray-900 mb-4">Ils m'ont fait confiance</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Découvrez les retours authentiques de clients qui ont transformé leur intérieur avec Couleurs et pinceaux.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-md border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="flex items-center gap-4 mb-6">
+                        <img src="https://lh3.googleusercontent.com/a/ACg8ocKTKyFWcicNZzfDp1x-w6-B7IgXkUMdKq05rPsTm4eiZh9jDw=s128-c0x00000000-cc-rp-mo" alt="Brigitte Laban" class="w-12 h-12 rounded-full object-cover">
+                        <div>
+                            <h4 class="font-bold text-gray-900">Brigitte Laban</h4>
+                            <div class="flex text-yellow-400 text-sm">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic relative z-10">
+                        <i class="fa-solid fa-quote-left text-brand-200 text-3xl absolute -top-2 -left-2 -z-10"></i>
+                        "Après un chantier réalisé avec soin, conseils et professionnalisme, nous sommes enchantés du résultat de peinture de notre escalier et ne manquerons pas de faire appel à Couleurs et Pinceaux à nouveau. Un grand merci à cet artisan de qualité."
+                    </p>
+                    <div class="mt-4 text-xs text-gray-400 font-medium">Il y a 4 mois</div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-md border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="flex items-center gap-4 mb-6">
+                        <img src="https://lh3.googleusercontent.com/a/ACg8ocJyMqufFRjFof_W99jfzlB6NjRfLFTKQfGL-Z_4FdqG_t23nA=s128-c0x00000000-cc-rp-mo" alt="amine djeb" class="w-12 h-12 rounded-full object-cover">
+                        <div>
+                            <h4 class="font-bold text-gray-900">amine djeb</h4>
+                            <div class="flex text-yellow-400 text-sm">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic relative z-10">
+                        <i class="fa-solid fa-quote-left text-brand-200 text-3xl absolute -top-2 -left-2 -z-10"></i>
+                        "Très satisfait, je vous recommande cet Artisan. Très professionnel, ponctuel, soucieux du travail bien fait et à l'écoute du client. Si vous êtes perfectionniste dans l'âme, vous recherchez un travail de qualité qui perdurera dans le temps, vous avez trouvé :)"
+                    </p>
+                    <div class="mt-4 text-xs text-gray-400 font-medium">Il y a 2 mois</div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-md border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="flex items-center gap-4 mb-6">
+                        <img src="https://lh3.googleusercontent.com/a-/ALV-UjX4DY2tT-6RZAM8uyyQwrN1uAIG84kL22sD5jSyOppXWWVRWMAD=s128-c0x00000000-cc-rp-mo-ba4" alt="Christian Menis" class="w-12 h-12 rounded-full object-cover">
+                        <div>
+                            <h4 class="font-bold text-gray-900">Christian Menis</h4>
+                            <div class="flex text-yellow-400 text-sm">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic relative z-10 line-clamp-6">
+                        <i class="fa-solid fa-quote-left text-brand-200 text-3xl absolute -top-2 -left-2 -z-10"></i>
+                        "Vous cherchez un Artisan sérieux, ponctuel, toujours à votre écoute pour réaliser votre demande de projet, peinture sol, agencement, décoration et plus... il est là, prêt à vous donner entière satisfaction, avec son travail bien fait et propre dans les règles."
+                    </p>
+                    <div class="mt-4 text-xs text-gray-400 font-medium">Il y a 4 mois</div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="https://www.google.com/maps?cid=7751336069929283002" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-brand-600 font-bold hover:text-brand-800 transition-colors">
+                    <i class="fa-brands fa-google mr-2 text-xl"></i> Lire les 41 avis sur Google Maps
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call To Action Final -->
+    <section class="py-16 bg-gradient-to-br from-brand-600 to-brand-800 relative overflow-hidden">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <h2 class="text-3xl md:text-4xl font-heading font-bold text-white mb-6">Prêt à transformer votre intérieur à Toulouse ?</h2>
+            <p class="text-brand-100 text-lg mb-10 max-w-2xl mx-auto">N'attendez plus. Demandez dès aujourd'hui votre devis gratuit et détaillé. Je me déplace rapidement pour évaluer votre projet.</p>
+            <a href="tel:0676752520" class="inline-flex items-center justify-center px-10 py-5 text-xl font-bold rounded-full text-brand-900 bg-white hover:bg-gray-50 shadow-2xl transform hover:scale-105 transition-all">
+                <i class="fa-solid fa-phone mr-3 text-brand-600"></i>
+                Appeler le 06 76 75 25 20
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+                <!-- Entreprise -->
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-brand-400">
+                            <i class="fa-solid fa-paint-roller"></i>
+                        </div>
+                        <span class="font-heading font-bold text-2xl text-white tracking-tight">
+                            Couleurs et pinceaux
+                        </span>
+                    </div>
+                    <p class="text-gray-400 leading-relaxed mb-6">
+                        Votre artisan peintre et décorateur de confiance intervenant à Toulouse et ses alentours. Rigueur, propreté et perfectionnisme au service de votre habitat.
+                    </p>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h4 class="text-white font-heading font-bold text-lg mb-6 uppercase tracking-wider">Contact & Accès</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot mt-1 text-brand-400"></i>
+                            <span>13 Imp. Duroc<br>31200 Toulouse, France</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-brand-400"></i>
+                            <a href="tel:0676752520" class="hover:text-white transition-colors font-semibold text-lg">06 76 75 25 20</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-brands fa-google text-brand-400"></i>
+                            <span class="text-yellow-400 font-bold flex items-center gap-1">5.0 <i class="fa-solid fa-star text-sm"></i></span> (41 avis)
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Horaires -->
+                <div>
+                    <h4 class="text-white font-heading font-bold text-lg mb-6 uppercase tracking-wider">Horaires d'ouverture</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex justify-between border-b border-gray-800 pb-2">
+                            <span>Lundi</span> <span>08:00 – 20:00</span>
+                        </li>
+                        <li class="flex justify-between border-b border-gray-800 pb-2">
+                            <span>Mardi</span> <span>08:00 – 20:00</span>
+                        </li>
+                        <li class="flex justify-between border-b border-gray-800 pb-2">
+                            <span>Mercredi</span> <span>08:00 – 20:00</span>
+                        </li>
+                        <li class="flex justify-between border-b border-gray-800 pb-2">
+                            <span>Jeudi</span> <span>08:00 – 20:00</span>
+                        </li>
+                        <li class="flex justify-between border-b border-gray-800 pb-2">
+                            <span>Vendredi</span> <span>08:00 – 20:00</span>
+                        </li>
+                        <li class="flex justify-between border-b border-gray-800 pb-2">
+                            <span>Samedi</span> <span>09:00 – 12:00</span>
+                        </li>
+                        <li class="flex justify-between text-gray-500 pt-1">
+                            <span>Dimanche</span> <span>Fermé</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center text-sm text-gray-500 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p>&copy; 2024 Couleurs et pinceaux. Tous droits réservés.</p>
+                <p>Créé pour un artisan de qualité à Toulouse.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
